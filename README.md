@@ -3597,3 +3597,63 @@ Connecting homeowners with trusted professionals through a secure, modern, and s
 </div>
 
 ---
+
+---
+
+# 🚀 About the Project
+
+**HiFix – AI-Powered Home Service Marketplace** is a full-stack mobile application developed to simplify the process of finding and booking trusted home service professionals.
+
+The project aims to bridge the gap between homeowners and skilled workers by providing a single platform where users can discover professionals, explore services, schedule appointments, communicate with workers, and manage bookings.
+
+### 🎯 Project Objectives
+
+- To simplify the process of finding reliable home service professionals.
+- To connect customers with skilled workers through a digital platform.
+- To provide a convenient and user-friendly service booking experience.
+- To enable communication between customers and workers.
+- To improve transparency through ratings and reviews.
+- To establish a foundation for AI-powered worker recommendations.
+
+### 💡 Problem Statement
+
+Finding reliable professionals for household services often involves searching through multiple sources, making phone calls, comparing prices, and checking availability manually.
+
+HiFix addresses these challenges by bringing service discovery, worker profiles, booking management, and communication together in one mobile application.
+
+### ⚙️ Project Implementation
+
+The application uses React Native with Expo for mobile development, Node.js and Express.js for backend services, and MySQL for database management.
+
+JWT authentication provides secure access to application features, while separate user and worker interfaces support the needs of both sides of the marketplace.
+
+### 🌟 Expected Outcome
+
+HiFix aims to provide a convenient, reliable, and scalable digital platform that improves how homeowners access local services while helping skilled professionals connect with potential customers.
+
+### 🔮 Future Scope
+
+- AI-based worker recommendation system.
+- Google Maps and live location integration.
+- Online payment gateway integration.
+- Push notifications and booking reminders.
+- AI-powered home maintenance assistant.
+- Advanced analytics and worker performance insights.
+
+---
+
+### 📌 Project Summary
+
+| Attribute | Details |
+|---|---|
+| Project Name | HiFix |
+| Project Type | Full-Stack Mobile Application |
+| Domain | AI & Home Service Marketplace |
+| Frontend | React Native, Expo |
+| Backend | Node.js, Express.js |
+| Database | MySQL |
+| Authentication | JWT |
+| Target Platforms | Android and iOS |
+| Repository | GitHub |
+
+**HiFix — Connecting Homes with Trusted Professionals, One Booking at a Time.**
