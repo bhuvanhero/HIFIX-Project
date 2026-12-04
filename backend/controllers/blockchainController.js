@@ -117,6 +117,7 @@ const blockchainController = {
       const result = await BlockchainService.verifyReceipt(req.params.id);
       return res.json({ success: true, data: result });
     } catch (e) { next(e); }
+
   },
 
   /** GET /api/blockchain/verify/public/:hash — Public zero-auth hash lookup */
@@ -125,6 +126,7 @@ const blockchainController = {
       const result = await BlockchainService.verifyByHash(req.params.hash);
       return res.json({ success: true, data: result });
     } catch (e) { next(e); }
+    
   },
 
   /** GET /api/blockchain/certificate/:id/pdf — Download PDF Certificate (FIX 2) */
